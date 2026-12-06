@@ -114,3 +114,16 @@ button.ghost:hover{color:var(--fg)}
 @media(prefers-reduced-motion:reduce){.subj{transition:none}.subj:hover{transform:none}}
 .subj-act{flex-wrap:nowrap}.subj-act button{flex:1 1 0;min-width:0;padding:8px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(max-width:560px){body.is-home h1{flex:1 1 auto}body.is-home .ctrl{flex:0 0 auto}}
+
+/* flip cards */
+.fc{perspective:1400px;cursor:pointer;outline:none;-webkit-user-select:none;user-select:none}
+.fc-in{display:grid;transition:transform .55s cubic-bezier(.4,.2,.2,1);transform-style:preserve-3d}
+.fc.flipped .fc-in{transform:rotateY(180deg)}
+.fc-f,.fc-b{grid-area:1/1;min-height:230px;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--bg);backface-visibility:hidden;-webkit-backface-visibility:hidden;display:flex;flex-direction:column;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.fc-b{transform:rotateY(180deg);border-color:var(--acc)}
+.fc:focus-visible .fc-f,.fc:focus-visible .fc-b{box-shadow:0 0 0 2px var(--acc)}
+.fc-tag{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:8px;font-weight:600}
+.fc-hint{margin-top:14px;font-size:.82rem;color:var(--mute);text-align:center}
+.fc-act button:disabled{opacity:.35}
+@media (prefers-reduced-motion:reduce){.fc-in{transition:none}}
+@media (max-width:600px){.fc-f,.fc-b{min-height:200px;padding:14px}}

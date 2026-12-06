@@ -7,7 +7,7 @@ pl:{app:'Egzamin · semestr 7',learn:'Nauka',test:'Test',cards:'Fiszki',exam:'Eg
  count:'Liczba pytań',home:'Przedmioty',chooseSubj:'Wybierz przedmiot',chooseHint:'Od czego zaczynamy? Wybierz przedmiot – potem nauka, test, fiszki albo symulacja egzaminu.',mastered:'opanowane',peek:'Pokaż odpowiedź',peeked:'Podejrzano odpowiedź – pytanie trafia do „Błędów”.',time:'Czas',avgTime:'średnio na pytanie',allQ:'Wszystkie pytania z przedmiotu',startAll:'Start – wszystkie',examAllTime:'Czas dla wszystkich pytań',order:'Kolejność',random:'losowa',seq:'po kolei',source:'Źródło pytań',all:'wszystkie',examOnly:'tylko z egzaminu/kolokwium',trainOnly:'tylko treningowe',
  onlyNew:'tylko nieopanowane',correct:'Dobrze!',wrong:'Źle.',answer:'Odpowiedź',expl:'Wyjaśnienie',note:'Uwaga',refs:'Gdzie w wykładzie',web:'Źródła zewnętrzne',
  lecture:'z wykładu',external:'źródło zewn.',disputed:'sporne / niepewne',training:'pytanie treningowe (własne)',flash:'fiszka',
- show:'Pokaż odpowiedź',knew:'Wiedziałem',didnt:'Nie wiedziałem',flip:'Kliknij, by odwrócić',
+ show:'Pokaż odpowiedź',knew:'Wiedziałem',didnt:'Nie wiedziałem',flip:'Kliknij, by odwrócić fiszkę',flipBack:'Kliknij, by wrócić do pytania',question:'Pytanie',answerLbl:'Odpowiedź',
  score:'Wynik',time:'Czas',left:'Pozostało',review:'Przegląd',mistakesEmpty:'Brak błędów do powtórki. 🎉',
  searchPh:'Szukaj w pytaniach i pigułkach…',noRes:'Brak wyników.',stats:'Postęp',answered:'opanowane',reset:'Wyzeruj postęp',
  resetQ:'Na pewno wyzerować postęp?',timeLimit:'Limit czasu (min)',multiHint:'Wielokrotny wybór – zaznacz wszystkie poprawne odpowiedzi (pola ☐)',singleHint:'Jedna poprawna odpowiedź (pola ○)',pills:'Pigułki wiedzy',
@@ -18,7 +18,7 @@ uk:{app:'Іспит · 7 семестр',learn:'Навчання',test:'Тест
  count:'Кількість питань',home:'Предмети',chooseSubj:'Оберіть предмет',chooseHint:'З чого почнемо? Оберіть предмет – далі навчання, тест, картки або симуляція іспиту.',mastered:'вивчено',peek:'Показати відповідь',peeked:'Відповідь підглянуто – питання потрапляє в «Помилки».',time:'Час',avgTime:'в середньому на питання',allQ:'Усі питання предмета',startAll:'Старт – усі',examAllTime:'Час на всі питання',order:'Порядок',random:'випадковий',seq:'по черзі',source:'Джерело питань',all:'усі',examOnly:'лише з іспиту/колоквіуму',trainOnly:'лише тренувальні',
  onlyNew:'лише невивчені',correct:'Правильно!',wrong:'Неправильно.',answer:'Відповідь',expl:'Пояснення',note:'Примітка',refs:'Де в лекції',web:'Зовнішні джерела',
  lecture:'з лекції',external:'зовн. джерело',disputed:'спірне / невпевнено',training:'тренувальне питання (власне)',flash:'картка',
- show:'Показати відповідь',knew:'Знав',didnt:'Не знав',flip:'Натисни, щоб перевернути',
+ show:'Показати відповідь',knew:'Знав',didnt:'Не знав',flip:'Натисни, щоб перевернути картку',flipBack:'Натисни, щоб повернутись до питання',question:'Питання',answerLbl:'Відповідь',
  score:'Результат',time:'Час',left:'Залишилось',review:'Огляд',mistakesEmpty:'Немає помилок для повторення. 🎉',
  searchPh:'Пошук у питаннях і пігулках…',noRes:'Нічого не знайдено.',stats:'Прогрес',answered:'засвоєно',reset:'Скинути прогрес',
  resetQ:'Точно скинути прогрес?',timeLimit:'Ліміт часу (хв)',multiHint:'Кілька відповідей – познач усі правильні (поля ☐)',singleHint:'Одна правильна відповідь (поля ○)',pills:'Пігулки знань',
@@ -207,20 +207,21 @@ function render0(){$('tabs').querySelector('.on')&&0}
 function cardView(v){
  var s=S.sess;if(s.i>=s.list.length){s.res=s.res||[];return resultCards(v)}
  var q=s.list[s.i];
- var h='<div class="card"><div class="row small mute"><span>'+(s.i+1)+' '+t('of')+' '+s.list.length+'</span><div class="sp"></div><span class="clock" id="clock">⏱ '+fmt(Date.now()-s.t0)+'</span></div><div class="prog" style="margin:6px 0"><i style="width:'+(100*s.i/s.list.length)+'%"></i></div>';
- h+='<div class="flip" id="flip">';
- if(!s.revealed){h+='<div>'+badges(q)+'</div><div class="q">'+esc(q.q)+'</div>'+(q.code?'<pre><code>'+esc(q.code)+'</code></pre>':'')+(q.opts&&q.opts.length&&0?'':'')+'<div class="mute small">'+t('flip')+'</div>'}
- else{
-  var ans=isFlash(q)?'':q.ans.map(function(i){return letter(i)+'. '+q.opts[i]}).join('\n');
-  h+='<div class="q">'+esc(q.q)+'</div>'+(ans?'<div class="res ok" style="white-space:pre-wrap"><b>'+esc(ans)+'</b></div>':'')+explHtml(q);
- }
- h+='</div>';
- if(s.revealed)h+='<div class="row" style="margin-top:12px"><button id="knew" class="primary">'+t('knew')+'</button><button id="didnt">'+t('didnt')+'</button></div>';
+ var ans=isFlash(q)?'':q.ans.map(function(i){return letter(i)+'. '+q.opts[i]}).join('\n');
+ var h='<div class="card"><div class="row small mute"><span>'+(s.i+1)+' '+t('of')+' '+s.list.length+'</span><div class="sp"></div><span class="clock" id="clock">⏱ '+fmt(Date.now()-s.t0)+'</span></div><div class="prog" style="margin:6px 0 14px"><i style="width:'+(100*s.i/s.list.length)+'%"></i></div>';
+ h+='<div class="fc'+(s.revealed?' flipped':'')+'" id="flip" tabindex="0" role="button" aria-label="'+esc(t('flip'))+'"><div class="fc-in">'+
+  '<div class="fc-f"><div class="fc-tag">'+t('question')+'</div><div>'+badges(q)+'</div><div class="q">'+esc(q.q)+'</div>'+(q.code?'<pre><code>'+esc(q.code)+'</code></pre>':'')+'<div class="fc-hint">↻ '+t('flip')+'</div></div>'+
+  '<div class="fc-b"><div class="fc-tag">'+t('answerLbl')+'</div><div class="small mute" style="margin-bottom:8px">'+esc(q.q)+'</div>'+(ans?'<div class="res ok" style="white-space:pre-wrap"><b>'+esc(ans)+'</b></div>':'')+explHtml(q)+'<div class="fc-hint">↻ '+t('flipBack')+'</div></div>'+
+  '</div></div>';
+ h+='<div class="row fc-act" style="margin-top:14px"><button id="knew" class="primary"'+(s.revealed?'':' disabled')+'>'+t('knew')+'</button><button id="didnt"'+(s.revealed?'':' disabled')+'>'+t('didnt')+'</button></div>';
  h+='</div>';v.innerHTML=h;
  tick(v);
- $('flip').onclick=function(e){if(e.target.tagName==='A')return;s.revealed=!s.revealed;cardView(v)};
+ var fc=$('flip');
+ function flip(){s.revealed=!s.revealed;fc.classList.toggle('flipped',s.revealed);$('knew').disabled=$('didnt').disabled=!s.revealed}
+ fc.onclick=function(e){if(e.target.tagName==='A')return;flip()};
+ fc.onkeydown=function(e){if(e.key===' '||e.key==='Enter'){e.preventDefault();flip()}};
  function nx(ok){mark(q.id,ok);s.res.push({q:q,ok:ok});s.i++;s.revealed=false;cardView(v)}
- if($('knew'))$('knew').onclick=function(){nx(true)};if($('didnt'))$('didnt').onclick=function(){nx(false)};
+ $('knew').onclick=function(){nx(true)};$('didnt').onclick=function(){nx(false)};
 }
 function resultCards(v){clearInterval(timerH);var s=S.sess;if(!s.t1)s.t1=Date.now();var ok=s.res.filter(function(r){return r.ok}).length;
  v.innerHTML='<div class="card"><div class="stat">'+t('score')+': '+ok+' / '+s.list.length+'</div><div class="mute">⏱ '+t('time')+': <b>'+fmt(s.t1-s.t0)+'</b></div><div class="row" style="margin-top:10px"><button class="primary" id="again">'+t('again')+'</button></div></div>';$('again').onclick=function(){setup(v)}}
