@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#12151b">
+<script>try{var o=JSON.parse(localStorage.getItem("exam7.v1")||"{}");document.documentElement.setAttribute("data-theme",o.theme==="light"?"light":"dark")}catch(e){document.documentElement.setAttribute("data-theme","dark")}</script>
+<title>Egzamin · semestr 7</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="bar">
+    <h1 id="title">Egzamin · semestr 7</h1>
+    <div class="ctrl">
+      <select id="subject" aria-label="Przedmiot"></select>
+      <button id="lang" class="pill" title="PL / UA">PL</button>
+      <button id="theme" class="pill" title="Dark / Light" aria-label="Dark / Light">☾</button>
+    </div>
+  </div>
+  <nav id="tabs"></nav>
+</header>
+<main id="view"></main>
+<footer id="foot"></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
