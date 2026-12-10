@@ -76,7 +76,7 @@ pre{max-width:100%;-webkit-overflow-scrolling:touch}
  main{padding:10px;padding-left:max(10px,env(safe-area-inset-left));padding-right:max(10px,env(safe-area-inset-right))}
  .card{padding:12px;border-radius:10px}
  .bar{gap:8px}
- h1{flex:1 1 100%}
+ .brand{flex:1 1 100%}
  .ctrl{flex:1 1 100%}
  #subject{flex:1;min-width:0}
  nav{padding:0 4px}
@@ -113,7 +113,7 @@ button.ghost:hover{color:var(--fg)}
 .res.peek{color:var(--warn)}
 @media(prefers-reduced-motion:reduce){.subj{transition:none}.subj:hover{transform:none}}
 .subj-act{flex-wrap:nowrap}.subj-act button{flex:1 1 0;min-width:0;padding:8px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-@media(max-width:560px){body.is-home h1{flex:1 1 auto}body.is-home .ctrl{flex:0 0 auto}}
+@media(max-width:560px){body.is-home .brand{flex:1 1 auto}body.is-home .ctrl{flex:0 0 auto}}
 
 /* flip cards */
 .fc{perspective:1400px;cursor:pointer;outline:none;-webkit-user-select:none;user-select:none}
@@ -127,3 +127,28 @@ button.ghost:hover{color:var(--fg)}
 .fc-act button:disabled{opacity:.35}
 @media (prefers-reduced-motion:reduce){.fc-in{transition:none}}
 @media (max-width:600px){.fc-f,.fc-b{min-height:200px;padding:14px}}
+
+/* open word question */
+input.wd{width:100%;font-size:1.1rem;padding:12px 14px;margin-top:10px;border-radius:10px;border:2px solid var(--line);background:var(--bg)}
+input.wd:focus{outline:none;border-color:var(--acc)}
+input.wd.ok{border-color:var(--ok);background:var(--okbg)}
+input.wd.bad{border-color:var(--bad);background:var(--badbg)}
+
+/* ---- branding / polish ---- */
+.brand{display:flex;align-items:center;gap:10px;min-width:0;cursor:pointer}
+.brand h1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:.01em}
+.logo{width:30px;height:30px;flex:none;border-radius:8px;box-shadow:0 2px 8px rgba(58,86,212,.35)}
+header{background:color-mix(in srgb,var(--card) 86%,transparent);-webkit-backdrop-filter:saturate(1.4) blur(12px);backdrop-filter:saturate(1.4) blur(12px)}
+body{background:radial-gradient(1100px 520px at 88% -8%,rgba(107,155,255,.13),transparent 60%),radial-gradient(900px 480px at -10% 105%,rgba(76,194,127,.07),transparent 60%),var(--bg);background-attachment:fixed}
+[data-theme=light] body{background:radial-gradient(1100px 520px at 88% -8%,rgba(47,111,237,.08),transparent 60%),var(--bg)}
+.hero{display:flex;align-items:center;gap:16px;margin:10px 0 20px}
+.hero .hero-logo{width:56px;height:56px;flex:none;border-radius:14px;box-shadow:0 6px 20px rgba(58,86,212,.35)}
+.hero h2{font-size:1.6rem;background:linear-gradient(90deg,var(--fg),var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.subj{--sa:var(--acc);border-top:3px solid var(--sa);box-shadow:0 4px 18px rgba(0,0,0,.12)}
+.subj[data-s=pwo]{--sa:#f0b24d}.subj[data-s=dotnet]{--sa:#a78bfa}.subj[data-s=java]{--sa:#ff8a65}.subj[data-s=salesforce]{--sa:#38bdf8}
+[data-theme=light] .subj[data-s=pwo]{--sa:#c98a12}[data-theme=light] .subj[data-s=dotnet]{--sa:#7c5ce0}[data-theme=light] .subj[data-s=java]{--sa:#e0603a}[data-theme=light] .subj[data-s=salesforce]{--sa:#0e8fc7}
+.subj .ico{color:var(--sa);background:color-mix(in srgb,var(--sa) 15%,transparent)}
+.subj .prog i{background:var(--sa)}
+.subj:hover{border-color:var(--sa);border-top-color:var(--sa)}
+.card{box-shadow:0 2px 12px rgba(0,0,0,.08)}
+@media(max-width:560px){.hero .hero-logo{display:none}.hero h2{font-size:1.3rem}.logo{width:26px;height:26px}}

@@ -6,24 +6,24 @@ pl:{app:'Egzamin · semestr 7',learn:'Nauka',test:'Test',cards:'Fiszki',exam:'Eg
  questions:'pytań',start:'Start',next:'Dalej',prev:'Wstecz',check:'Sprawdź',finish:'Zakończ',again:'Jeszcze raz',
  count:'Liczba pytań',home:'Przedmioty',chooseSubj:'Wybierz przedmiot',chooseHint:'Od czego zaczynamy? Wybierz przedmiot – potem nauka, test, fiszki albo symulacja egzaminu.',mastered:'opanowane',peek:'Pokaż odpowiedź',peeked:'Podejrzano odpowiedź – pytanie trafia do „Błędów”.',time:'Czas',avgTime:'średnio na pytanie',allQ:'Wszystkie pytania z przedmiotu',startAll:'Start – wszystkie',examAllTime:'Czas dla wszystkich pytań',order:'Kolejność',random:'losowa',seq:'po kolei',source:'Źródło pytań',all:'wszystkie',examOnly:'tylko z egzaminu/kolokwium',trainOnly:'tylko treningowe',
  onlyNew:'tylko nieopanowane',correct:'Dobrze!',wrong:'Źle.',answer:'Odpowiedź',expl:'Wyjaśnienie',note:'Uwaga',refs:'Gdzie w wykładzie',web:'Źródła zewnętrzne',
- lecture:'z wykładu',external:'źródło zewn.',disputed:'sporne / niepewne',training:'pytanie treningowe (własne)',flash:'fiszka',
+ lecture:'z wykładu',external:'źródło zewn.',disputed:'sporne / niepewne',training:'pytanie treningowe (własne)',flash:'fiszka',openQ:'pytanie otwarte',wordHint:'Pytanie otwarte – wpisz jedno słowo (wielkość liter nie ma znaczenia)',wordPh:'wpisz odpowiedź…',yourAns:'Twoja odpowiedź',
  show:'Pokaż odpowiedź',knew:'Wiedziałem',didnt:'Nie wiedziałem',flip:'Kliknij, by odwrócić fiszkę',flipBack:'Kliknij, by wrócić do pytania',question:'Pytanie',answerLbl:'Odpowiedź',
  score:'Wynik',time:'Czas',left:'Pozostało',review:'Przegląd',mistakesEmpty:'Brak błędów do powtórki. 🎉',
  searchPh:'Szukaj w pytaniach i pigułkach…',noRes:'Brak wyników.',stats:'Postęp',answered:'opanowane',reset:'Wyzeruj postęp',
  resetQ:'Na pewno wyzerować postęp?',timeLimit:'Limit czasu (min)',multiHint:'Wielokrotny wybór – zaznacz wszystkie poprawne odpowiedzi (pola ☐)',singleHint:'Jedna poprawna odpowiedź (pola ○)',pills:'Pigułki wiedzy',
  legend:'Odnośniki: W# = wykład PWO, L# = wykład .NET, J# = slajd Java-2, S# = slajd KPWA, COM/ARCH = wykład 6/7 KWA (Salesforce). Pytania egzaminacyjne zostały przepisane jako tekst; skany ani wykłady nie są tu publikowane.',
- trainWarn:'Salesforce: 55 pytań z prawdziwych testów (2025) + pytania treningowe ułożone z wykładu (oznaczone „treningowe”). W „Źródle pytań” możesz wybrać tylko testy.',empty:'Brak pytań dla tych ustawień.',of:'z',export:'Eksport postępu'},
+ trainWarn:'Część pytań to pytania treningowe ułożone z wykładu (oznaczone „treningowe”). W „Źródle pytań” możesz wybrać tylko prawdziwe pytania z testów albo tylko treningowe.',empty:'Brak pytań dla tych ustawień.',of:'z',export:'Eksport postępu'},
 uk:{app:'Іспит · 7 семестр',learn:'Навчання',test:'Тест',cards:'Картки',exam:'Іспит',mistakes:'Помилки',search:'Пошук',
  questions:'питань',start:'Старт',next:'Далі',prev:'Назад',check:'Перевірити',finish:'Завершити',again:'Ще раз',
  count:'Кількість питань',home:'Предмети',chooseSubj:'Оберіть предмет',chooseHint:'З чого почнемо? Оберіть предмет – далі навчання, тест, картки або симуляція іспиту.',mastered:'вивчено',peek:'Показати відповідь',peeked:'Відповідь підглянуто – питання потрапляє в «Помилки».',time:'Час',avgTime:'в середньому на питання',allQ:'Усі питання предмета',startAll:'Старт – усі',examAllTime:'Час на всі питання',order:'Порядок',random:'випадковий',seq:'по черзі',source:'Джерело питань',all:'усі',examOnly:'лише з іспиту/колоквіуму',trainOnly:'лише тренувальні',
  onlyNew:'лише невивчені',correct:'Правильно!',wrong:'Неправильно.',answer:'Відповідь',expl:'Пояснення',note:'Примітка',refs:'Де в лекції',web:'Зовнішні джерела',
- lecture:'з лекції',external:'зовн. джерело',disputed:'спірне / невпевнено',training:'тренувальне питання (власне)',flash:'картка',
+ lecture:'з лекції',external:'зовн. джерело',disputed:'спірне / невпевнено',training:'тренувальне питання (власне)',flash:'картка',openQ:'відкрите питання',wordHint:'Відкрите питання – впиши одне слово (регістр не важливий)',wordPh:'впиши відповідь…',yourAns:'Твоя відповідь',
  show:'Показати відповідь',knew:'Знав',didnt:'Не знав',flip:'Натисни, щоб перевернути картку',flipBack:'Натисни, щоб повернутись до питання',question:'Питання',answerLbl:'Відповідь',
  score:'Результат',time:'Час',left:'Залишилось',review:'Огляд',mistakesEmpty:'Немає помилок для повторення. 🎉',
  searchPh:'Пошук у питаннях і пігулках…',noRes:'Нічого не знайдено.',stats:'Прогрес',answered:'засвоєно',reset:'Скинути прогрес',
  resetQ:'Точно скинути прогрес?',timeLimit:'Ліміт часу (хв)',multiHint:'Кілька відповідей – познач усі правильні (поля ☐)',singleHint:'Одна правильна відповідь (поля ○)',pills:'Пігулки знань',
  legend:'Посилання: W# = лекція PWO, L# = лекція .NET, J# = слайд Java-2, S# = слайд KPWA, COM/ARCH = лекція 6/7 KWA (Salesforce). Питання з іспиту переписано текстом; скани та лекції тут не публікуються.',
- trainWarn:'Salesforce: 55 питань зі справжніх тестів (2025) + тренувальні питання за лекцією (позначені «тренувальні»). У «Джерелі питань» можна вибрати лише тести.',empty:'Немає питань для цих налаштувань.',of:'з',export:'Експорт прогресу'}
+ trainWarn:'Частина питань – тренувальні, складені за лекцією (позначені «тренувальні»). У «Джерелі питань» можна вибрати лише справжні питання з тестів або лише тренувальні.',empty:'Немає питань для цих налаштувань.',of:'з',export:'Експорт прогресу'}
 };
 var KEY='exam7.v1';
 var S={lang:'pl',theme:'',subj:D[0].id,mode:'learn',prog:{},cfg:{count:20,order:'random',src:'all',onlyNew:false,minutes:30},sess:null};
@@ -37,7 +37,9 @@ function $(id){return document.getElementById(id)}
 function subj(){return D.filter(function(s){return s.id===S.subj})[0]}
 function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var x=a[i];a[i]=a[j];a[j]=x}return a}
 function prep(q){if(!q.gen||!q.opts||!q.opts.length)return q;var perm=shuffle(q.opts.map(function(_,i){return i}));var c={};for(var k in q)c[k]=q[k];c.opts=perm.map(function(i){return q.opts[i]});c.ans=q.ans.map(function(a){return perm.indexOf(a)});return c}
-function isFlash(q){return !q.opts||!q.opts.length}
+function isFlash(q){return (!q.opts||!q.opts.length)&&!q.word}
+function normW(x){return String(x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]/g,'')}
+function wordOk(q,x){var n=normW(x);return !!n&&(q.accept||[q.ans_text]).some(function(a){return normW(a)===n})}
 function P(id){return S.prog[id]||(S.prog[id]={ok:0,bad:0,last:''})}
 function mark(id,ok){var p=P(id);if(ok)p.ok++;else p.bad++;p.last=ok?'ok':'bad';save()}
 function mastered(id){var p=S.prog[id];return p&&p.last==='ok'}
@@ -62,7 +64,7 @@ function render(){shell();var v=$('view');({home:homeView,learn:learn,test:setup
 /* ---------- home ---------- */
 var ICON={pwo:'⎇',dotnet:'◆',java:'☕',salesforce:'☁'};
 function homeView(v){
- var h='<div class="hero"><h2>'+t('chooseSubj')+'</h2><p class="mute">'+t('chooseHint')+'</p></div><div class="subjects">';
+ var h='<div class="hero"><img class="hero-logo" src="favicon.svg?v=1" alt=""><div><h2>'+t('chooseSubj')+'</h2><p class="mute">'+t('chooseHint')+'</p></div></div><div class="subjects">';
  D.forEach(function(s){var qs=s.questions,m=qs.filter(function(q){return mastered(q.id)}).length,bad=qs.filter(function(q){var p=S.prog[q.id];return p&&p.last==='bad'}).length,pct=qs.length?Math.round(100*m/qs.length):0;
   h+='<div class="subj" data-s="'+s.id+'"><div class="subj-top"><span class="ico">'+(ICON[s.id]||'•')+'</span><div><div class="subj-name">'+esc(s[S.lang])+'</div><div class="mute small">'+qs.length+' '+t('questions')+' · '+s.pills.length+' '+t('pills').toLowerCase()+'</div></div></div>'+
    '<div class="prog"><i style="width:'+pct+'%"></i></div><div class="mute small">'+m+' / '+qs.length+' '+t('mastered')+' ('+pct+'%)'+(bad?' · '+t('mistakes')+': '+bad:'')+'</div>'+
@@ -124,6 +126,7 @@ function badges(q){
  else if(q.conf==='W')b+='<span class="badge W">'+t('external')+'</span>';
  else b+='<span class="badge Q">'+t('disputed')+'</span>';
  if(isFlash(q))b+='<span class="badge">'+t('flash')+'</span>';
+ if(q.word)b+='<span class="badge W">✎ '+t('openQ')+'</span>';
  return b;
 }
 function refsHtml(q){
@@ -163,6 +166,14 @@ function quizView(v){
   h+='<div>'+badges(q)+'</div><div class="q">'+esc(q.q)+'</div>'+(q.code?'<pre><code>'+esc(q.code)+'</code></pre>':'');
   if(!s.revealed)h+='<button class="primary" id="show">'+t('show')+'</button>';
   else h+=explHtml(q)+'<div class="row" style="margin-top:12px"><button id="knew" class="primary">'+t('knew')+'</button><button id="didnt">'+t('didnt')+'</button></div>';
+ }else if(q.word){
+  h+='<div>'+badges(q)+'</div><div class="q">'+esc(q.q)+'</div><div class="hint single">✎ '+t('wordHint')+'</div>';
+  h+='<input type="text" id="wd" class="wd'+(s.checked&&!exam?(s.peeked?'':s.lastOk?' ok':' bad'):'')+'" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="'+esc(t('wordPh'))+'" value="'+esc(s.typed||'')+'"'+(s.checked&&!exam?' disabled':'')+'>';
+  h+='<div class="row" style="margin-top:12px">';
+  if(!s.checked)h+='<button class="primary" id="chkw">'+(exam?t('next'):t('check'))+'</button>'+(exam?'':'<button id="peekw" class="ghost">👁 '+t('peek')+'</button>');
+  else h+='<span class="res '+(s.peeked?'peek':s.lastOk?'ok':'bad')+'"><b>'+(s.peeked?t('peeked'):s.lastOk?t('correct'):t('wrong'))+'</b></span><div class="sp"></div><button class="primary" id="nxw">'+t('next')+'</button>';
+  h+='</div>';
+  if(s.checked&&!exam)h+=explHtml(q);
  }else{
   h+=qCard(q,{sel:s.sel,reveal:s.checked&&!exam});
   h+='<div class="row" style="margin-top:12px">';
@@ -177,6 +188,16 @@ function quizView(v){
   if($('show'))$('show').onclick=function(){s.revealed=true;quizView(v)};
   if($('knew'))$('knew').onclick=function(){advance(v,true)};
   if($('didnt'))$('didnt').onclick=function(){advance(v,false)};
+  return;
+ }
+ if(q.word){
+  var inp=$('wd');
+  function nxt(){s.i++;s.typed='';s.checked=false;s.peeked=false;quizView(v)}
+  function chk(){s.typed=inp.value;var ok=wordOk(q,s.typed);mark(q.id,ok);s.res.push({q:q,ok:ok,sel:[],typed:s.typed});if(exam){nxt()}else{s.checked=true;s.lastOk=ok;quizView(v)}}
+  if(!inp.disabled){try{inp.focus()}catch(e){}inp.oninput=function(){s.typed=inp.value};inp.onkeydown=function(e){if(e.key==='Enter'){e.preventDefault();chk()}}}
+  if($('chkw'))$('chkw').onclick=chk;
+  if($('peekw'))$('peekw').onclick=function(){s.checked=true;s.peeked=true;s.lastOk=false;mark(q.id,false);s.res.push({q:q,ok:false,sel:[],typed:'',peek:true});quizView(v)};
+  if($('nxw'))$('nxw').onclick=nxt;
   return;
  }
  Array.prototype.forEach.call(v.querySelectorAll('.opt'),function(b){b.onclick=function(){
@@ -198,7 +219,7 @@ function resultView(v){
  var h='<div class="card"><div class="stat">'+t('score')+': '+ok+' / '+tot+' ('+Math.round(100*ok/Math.max(1,tot))+'%)</div><div class="mute">⏱ '+t('time')+': <b>'+fmt(el)+'</b> · '+fmt(el/Math.max(1,tot))+' '+t('avgTime')+'</div><div class="row" style="margin-top:10px"><button class="primary" id="again">'+t('again')+'</button></div></div>';
  var bad=s.res.filter(function(r){return !r.ok||s.kind!=='exam'});if(bad.length)h+='<h2 style="font-size:1.1rem">'+t('review')+'</h2>';
  s.res.forEach(function(r,i){if(r.ok&&s.kind==='exam')return;
-  h+='<div class="card">'+(isFlash(r.q)?'<div>'+badges(r.q)+'</div><div class="q">'+esc(r.q.q)+'</div>':qCard(r.q,{sel:r.sel,reveal:true}))+'<div class="res '+(r.ok?'ok':r.peek?'peek':'bad')+'"><b>'+(r.ok?t('correct'):r.peek?t('peek'):t('wrong'))+'</b></div>'+explHtml(r.q)+'</div>'});
+  h+='<div class="card">'+(isFlash(r.q)?'<div>'+badges(r.q)+'</div><div class="q">'+esc(r.q.q)+'</div>':qCard(r.q,{sel:r.sel,reveal:true}))+(r.q.word?'<div class="small" style="margin:6px 0">'+t('yourAns')+': <b>'+esc(r.typed||'—')+'</b></div>':'')+'<div class="res '+(r.ok?'ok':r.peek?'peek':'bad')+'"><b>'+(r.ok?t('correct'):r.peek?t('peek'):t('wrong'))+'</b></div>'+explHtml(r.q)+'</div>'});
  v.innerHTML=h;$('again').onclick=function(){setup(v)};render0();
 }
 function render0(){$('tabs').querySelector('.on')&&0}
@@ -264,7 +285,7 @@ function init(){
  $('theme').onclick=function(){S.theme=S.theme==='dark'?'light':'dark';save();rerender()};
  $('tabs').onclick=function(e){var b=e.target.closest('button');if(!b)return;S.mode=b.dataset.m;S.sess=null;clearInterval(timerH);save();render()};
  S.mode='home';S.sess=null;
- $('title').style.cursor='pointer';$('title').onclick=function(){S.mode='home';S.sess=null;clearInterval(timerH);render()};
+ $('title').style.cursor='pointer';$('title').onclick=$('logo').onclick=function(){S.mode='home';S.sess=null;clearInterval(timerH);render()};
  render();
 }
 init();
