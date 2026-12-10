@@ -11,8 +11,8 @@ pl:{app:'Egzamin · semestr 7',learn:'Nauka',test:'Test',cards:'Fiszki',exam:'Eg
  score:'Wynik',time:'Czas',left:'Pozostało',review:'Przegląd',mistakesEmpty:'Brak błędów do powtórki. 🎉',
  searchPh:'Szukaj w pytaniach i pigułkach…',noRes:'Brak wyników.',stats:'Postęp',answered:'opanowane',reset:'Wyzeruj postęp',
  resetQ:'Na pewno wyzerować postęp?',timeLimit:'Limit czasu (min)',multiHint:'Wielokrotny wybór – zaznacz wszystkie poprawne odpowiedzi (pola ☐)',singleHint:'Jedna poprawna odpowiedź (pola ○)',pills:'Pigułki wiedzy',
- legend:'Odnośniki: W# = wykład PWO, L# = wykład .NET, J# = slajd Java-2, S# = slajd KPWA (Salesforce). Pytania egzaminacyjne zostały przepisane jako tekst; skany ani wykłady nie są tu publikowane.',
- trainWarn:'Dla Salesforce nie ma prawdziwych pytań egzaminacyjnych – to pytania treningowe ułożone z wykładu.',empty:'Brak pytań dla tych ustawień.',of:'z',export:'Eksport postępu'},
+ legend:'Odnośniki: W# = wykład PWO, L# = wykład .NET, J# = slajd Java-2, S# = slajd KPWA, COM/ARCH = wykład 6/7 KWA (Salesforce). Pytania egzaminacyjne zostały przepisane jako tekst; skany ani wykłady nie są tu publikowane.',
+ trainWarn:'Salesforce: 55 pytań z prawdziwych testów (2025) + pytania treningowe ułożone z wykładu (oznaczone „treningowe”). W „Źródle pytań” możesz wybrać tylko testy.',empty:'Brak pytań dla tych ustawień.',of:'z',export:'Eksport postępu'},
 uk:{app:'Іспит · 7 семестр',learn:'Навчання',test:'Тест',cards:'Картки',exam:'Іспит',mistakes:'Помилки',search:'Пошук',
  questions:'питань',start:'Старт',next:'Далі',prev:'Назад',check:'Перевірити',finish:'Завершити',again:'Ще раз',
  count:'Кількість питань',home:'Предмети',chooseSubj:'Оберіть предмет',chooseHint:'З чого почнемо? Оберіть предмет – далі навчання, тест, картки або симуляція іспиту.',mastered:'вивчено',peek:'Показати відповідь',peeked:'Відповідь підглянуто – питання потрапляє в «Помилки».',time:'Час',avgTime:'в середньому на питання',allQ:'Усі питання предмета',startAll:'Старт – усі',examAllTime:'Час на всі питання',order:'Порядок',random:'випадковий',seq:'по черзі',source:'Джерело питань',all:'усі',examOnly:'лише з іспиту/колоквіуму',trainOnly:'лише тренувальні',
@@ -22,8 +22,8 @@ uk:{app:'Іспит · 7 семестр',learn:'Навчання',test:'Тест
  score:'Результат',time:'Час',left:'Залишилось',review:'Огляд',mistakesEmpty:'Немає помилок для повторення. 🎉',
  searchPh:'Пошук у питаннях і пігулках…',noRes:'Нічого не знайдено.',stats:'Прогрес',answered:'засвоєно',reset:'Скинути прогрес',
  resetQ:'Точно скинути прогрес?',timeLimit:'Ліміт часу (хв)',multiHint:'Кілька відповідей – познач усі правильні (поля ☐)',singleHint:'Одна правильна відповідь (поля ○)',pills:'Пігулки знань',
- legend:'Посилання: W# = лекція PWO, L# = лекція .NET, J# = слайд Java-2, S# = слайд KPWA (Salesforce). Питання з іспиту переписано текстом; скани та лекції тут не публікуються.',
- trainWarn:'Для Salesforce справжніх екзаменаційних питань немає – це тренувальні питання, складені за лекцією.',empty:'Немає питань для цих налаштувань.',of:'з',export:'Експорт прогресу'}
+ legend:'Посилання: W# = лекція PWO, L# = лекція .NET, J# = слайд Java-2, S# = слайд KPWA, COM/ARCH = лекція 6/7 KWA (Salesforce). Питання з іспиту переписано текстом; скани та лекції тут не публікуються.',
+ trainWarn:'Salesforce: 55 питань зі справжніх тестів (2025) + тренувальні питання за лекцією (позначені «тренувальні»). У «Джерелі питань» можна вибрати лише тести.',empty:'Немає питань для цих налаштувань.',of:'з',export:'Експорт прогресу'}
 };
 var KEY='exam7.v1';
 var S={lang:'pl',theme:'',subj:D[0].id,mode:'learn',prog:{},cfg:{count:20,order:'random',src:'all',onlyNew:false,minutes:30},sess:null};
