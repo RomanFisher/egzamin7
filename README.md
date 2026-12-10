@@ -1,15 +1,38 @@
-# Egzamin · semestr 7 (PWO, .NET, Java, Salesforce)
+<p align="center">
+  <img src="icon-192.png" width="96" height="96" alt="Logo Egzamin 7">
+</p>
 
-Statyczna aplikacja do nauki: pigułki wiedzy, test, fiszki, symulacja egzaminu, powtórka błędów, wyszukiwarka. PL (domyślnie) / UA. Responsywna (telefon, tablet, laptop); motyw ciemny domyślnie, przełącznik na jasny (☀/☾).
-Brak backendu – postęp zapisuje się w localStorage przeglądarki.
+<h1 align="center">Egzamin · semestr 7</h1>
 
-## Publikacja na GitHub Pages
-1. Utwórz repozytorium (np. `egzamin7`) i wgraj wszystkie pliki z tego folderu do gałęzi `main` (katalog główny).
-2. Settings → Pages → Source: *Deploy from a branch* → `main` / `/ (root)` → Save.
-3. Po ~1 min strona działa pod `https://<login>.github.io/egzamin7/`.
+<p align="center">
+  <b>PWO · .NET / ASP.NET Core · Java / Spring · Salesforce</b><br>
+  Pigułki wiedzy · Test · Fiszki · Symulacja egzaminu · Powtórka błędów · Wyszukiwarka
+</p>
 
-Lokalnie wystarczy otworzyć `index.html` (dane są w `data.js`, bez serwera).
+<p align="center">
+  <a href="https://romanfisher.github.io/egzamin7/"><b>▶ Otwórz aplikację</b></a>
+</p>
 
-## Dane
-`data.js` jest generowane z bazy pytań (`window.DATA`). Pytania egzaminacyjne są przepisane jako tekst; skany i oryginalne wykłady nie są publikowane.
-Znaczniki: „z wykładu” – odpowiedź potwierdzona slajdem; „źródło zewn.” – brak w wykładzie, podany link; „sporne” – klucz niepewny, opisany w uwadze; „treningowe” – pytania własne (Salesforce).
+<p align="center">
+  <img src="og-image.png" width="720" alt="Egzamin · semestr 7">
+</p>
+
+## Co jest w środku
+
+| Przedmiot | Pytania | W tym z prawdziwych testów |
+|---|---|---|
+| PWO – Procesy wytwarzania oprogramowania | 90 | 90 |
+| .NET / ASP.NET Core | 63 | 38 (+15 treningowych, +10 otwartych „wpisz słowo”) |
+| Java – Spring | 135 | 135 |
+| Salesforce (KWA) | 127 | 55 (+72 treningowe) |
+
+- Każda odpowiedź ma wyjaśnienie (PL / UA) i odnośnik do slajdu wykładu; gdy wykład nie wystarcza – link do źródła zewnętrznego.
+- Znaczniki: **z wykładu** – potwierdzone slajdem, **źródło zewn.** – link, **sporne** – klucz niepewny (opisany w uwadze), **treningowe** – pytania własne.
+- Tryby: nauka (pigułki), test z podglądem odpowiedzi, fiszki z animowanym obrotem, egzamin na czas, błędy, wyszukiwarka.
+- Ciemny motyw domyślnie, przełącznik na jasny; PL domyślnie, przełącznik na UA. Działa na telefonie, tablecie i laptopie; można dodać do ekranu głównego jak aplikację.
+
+## Technicznie
+
+Statyczna strona bez backendu (HTML + CSS + JS). Dane w `data.js`, postęp zapisuje się w `localStorage` przeglądarki. Lokalnie wystarczy otworzyć `index.html`.
+
+Pytania egzaminacyjne są przepisane jako tekst – skany i oryginalne wykłady nie są publikowane.
