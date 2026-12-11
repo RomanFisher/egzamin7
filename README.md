@@ -22,7 +22,7 @@
 | Przedmiot | Pytania | W tym z prawdziwych testów |
 |---|---|---|
 | PWO – Procesy wytwarzania oprogramowania | 90 | 90 |
-| .NET / ASP.NET Core | 63 | 38 (+15 treningowych, +10 otwartych „wpisz słowo”) |
+| .NET / ASP.NET Core | 80 | 55 (+15 treningowych, +10 otwartych „wpisz słowo”) |
 | Java – Spring | 135 | 135 |
 | Salesforce (KWA) | 127 | 55 (+72 treningowe) |
 
